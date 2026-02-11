@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Configurações</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <script type="module" defer src="js/app-init.js"></script>
+  <script type="module" defer src="js/configuracoes.js"></script>
+</head>
+<body>
+  <main class="content">
+    <div class="card" style="max-width:520px">
+      <h2>Configurações</h2>
+      
+      <form id="configForm" class="form">
+        <div>
+          <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Nome da Empresa</label>
+          <input id="company" type="text" placeholder="Ex: Minha Loja" />
+        </div>
+
+        <div>
+          <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Estoque Mínimo Padrão</label>
+          <input id="minStock" type="number" placeholder="5" />
+        </div>
+
+        <div style="display:flex;gap:8px;margin-top:16px">
+          <button type="submit">Salvar</button>
+          <button type="button" onclick="window.location.href='dashboard.html'" class="ghost">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

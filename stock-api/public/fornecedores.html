@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fornecedores</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <script type="module" defer src="js/app-init.js"></script>
+  <script type="module" defer src="js/fornecedores.js"></script>
+</head>
+<body>
+  <main class="content">
+    <div class="card">
+      <div class="flex">
+        <h2 style="margin:0">Fornecedores</h2>
+        <button id="newSup">+ Novo</button>
+      </div>
+      <table class="table" style="margin-top:12px"><thead><tr><th>Nome</th><th>CNPJ/CPF</th><th>Telefone</th><th>Email</th><th></th></tr></thead><tbody id="suppliers"></tbody></table>
+    </div>
+
+  </main>
+
+  <div id="supModal" class="modal-overlay hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3 id="supTitle">Novo Fornecedor</h3>
+      <form id="supForm">
+        <input id="supName" placeholder="Nome" required />
+        <input id="supDoc" placeholder="CNPJ/CPF" />
+        <input id="supPhone" placeholder="Telefone" />
+        <input id="supEmail" placeholder="Email" />
+        <div style="display:flex;gap:8px;margin-top:8px"><button type="submit">Salvar</button><button id="supCancel" data-action="close" type="button" class="ghost">Cancelar</button></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

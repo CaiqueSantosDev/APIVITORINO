@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Entradas de Estoque</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <script type="module" defer src="js/app-init.js"></script>
+  <script type="module" defer src="js/entradas.js"></script>
+</head>
+<body>
+  <main class="content">
+    <div class="card">
+      <h2>Registrar Entrada de Estoque</h2>
+      <p class="muted" style="margin:0 0 16px;font-size:.95rem">Registre a entrada de produtos do fornecedor</p>
+      
+      <form id="entryForm" class="form" style="max-width:620px">
+        <!-- Produto e Quantidade -->
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:12px">
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Produto</label>
+            <select id="entryProduct" required style="width:100%"></select>
+          </div>
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Quantidade</label>
+            <input id="entryQty" type="number" placeholder="0" min="1" required style="width:100%" />
+          </div>
+        </div>
+
+        <!-- Fornecedor e Data -->
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:12px">
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Fornecedor</label>
+            <select id="entrySupplier" style="width:100%"></select>
+          </div>
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Data</label>
+            <input id="entryDate" type="date" style="width:100%" />
+          </div>
+        </div>
+
+        <!-- Observação -->
+        <div>
+          <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Observação (opcional)</label>
+          <textarea id="entryNote" placeholder="Notas sobre esta entrada..." rows="2" style="width:100%"></textarea>
+        </div>
+
+        <!-- Ações -->
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+          <button type="button" onclick="window.history.back()" class="ghost">Cancelar</button>
+          <button type="submit">✓ Registrar Entrada</button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
+

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Categorias</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <script type="module" defer src="js/app-init.js"></script>
+  <script type="module" defer src="js/categorias.js"></script>
+</head>
+<body>
+  <main class="content">
+    <div class="card">
+      <div class="flex">
+        <h2 style="margin:0">Categorias</h2>
+        <button id="newCat">+ Nova</button>
+      </div>
+      <table class="table" style="margin-top:12px"><thead><tr><th>Nome</th><th></th></tr></thead><tbody id="cats"></tbody></table>
+    </div>
+  </main>
+
+  <!-- Modal: moved to end of body for proper z-index -->
+  <div id="catModal" class="modal-overlay hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3 id="catTitle">Nova Categoria</h3>
+      <form id="catForm">
+        <input id="catName" required placeholder="Nome da categoria" />
+        <div style="display:flex;gap:8px;margin-top:8px"><button type="submit">Salvar</button><button type="button" data-action="close" class="ghost">Cancelar</button></div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

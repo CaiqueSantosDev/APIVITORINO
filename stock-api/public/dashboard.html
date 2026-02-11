@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard | Estoque</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <script type="module" defer src="js/dashboard.js"></script>
+  <script type="module" defer src="js/app-init.js"></script>
+</head>
+<body>
+  <main class="content">
+    <!-- KPIs -->
+    <div class="grid">
+      <div class="card">
+        <div class="space-y-md">
+          <div class="text-small text-muted">Total de Produtos</div>
+          <div style="font-size:32px;font-weight:700;color:#0ea5a4" id="totalProducts">0</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="space-y-md">
+          <div class="text-small text-muted">Total em Estoque</div>
+          <div style="font-size:32px;font-weight:700;color:#22c55e" id="totalQuantity">0</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="space-y-md">
+          <div class="text-small text-muted">Estoque Baixo</div>
+          <div style="font-size:32px;font-weight:700;color:#ef4444" id="lowStockCount">0</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Produtos com Estoque Baixo -->
+    <div class="card space-y-md" style="margin-top:16px">
+      <h3>Produtos com Estoque Baixo</h3>
+      <div id="lowStock"></div>
+    </div>
+
+    <!-- Entradas e Saídas Recentes -->
+    <div class="grid-2" style="margin-top:16px">
+      <div class="card">
+        <h3>Entradas Recentes</h3>
+        <div id="recentEntries" style="display:flex;flex-direction:column;gap:8px;max-height:300px;overflow-y:auto"></div>
+      </div>
+      <div class="card">
+        <h3>Últimas Saídas</h3>
+        <div id="recentExits" style="display:flex;flex-direction:column;gap:8px;max-height:300px;overflow-y:auto"></div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

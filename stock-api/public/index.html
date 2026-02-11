@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Controle de Estoque</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-box">
+      <h1>Controle de Estoque</h1>
+
+      <!-- Toggle entre Login e Cadastro -->
+      <div class="form-toggle">
+        <button type="button" class="toggle-btn active" id="loginToggle">Entrar</button>
+        <button type="button" class="toggle-btn" id="signupToggle">Cadastro</button>
+      </div>
+
+      <!-- Formulário de Login -->
+      <form class="form" id="loginForm">
+        <input 
+          type="email" 
+          id="loginEmail" 
+          placeholder="Email"
+          required
+        />
+
+        <input 
+          type="password" 
+          id="loginPassword" 
+          placeholder="Senha"
+          required
+        />
+
+        <button type="submit">Entrar</button>
+
+        <p id="loginError" class="error"></p>
+      </form>
+
+      <!-- Formulário de Cadastro (oculto por padrão) -->
+      <form class="form hidden" id="signupForm">
+        <input 
+          type="text" 
+          id="fullName" 
+          placeholder="Nome completo"
+          required
+        />
+
+        <input 
+          type="email" 
+          id="signupEmail" 
+          placeholder="Email"
+          required
+        />
+
+        <input 
+          type="password" 
+          id="signupPassword" 
+          placeholder="Senha (mín. 6 caracteres)"
+          required
+        />
+
+        <input 
+          type="password" 
+          id="confirmPassword" 
+          placeholder="Confirmar senha"
+          required
+        />
+
+        <button type="submit">Criar Conta</button>
+
+        <p id="signupError" class="error"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

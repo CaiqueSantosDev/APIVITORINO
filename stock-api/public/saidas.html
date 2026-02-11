@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saídas de Estoque</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <script type="module" defer src="js/app-init.js"></script>
+  <script type="module" defer src="js/saidas.js"></script>
+</head>
+<body>
+  <main class="content">
+    <div class="card">
+      <h2>Registrar Saída de Estoque</h2>
+      <p class="muted" style="margin:0 0 16px;font-size:.95rem">Registre a saída de produtos (venda, perda ou transferência)</p>
+      
+      <form id="exitForm" class="form" style="max-width:620px">
+        <!-- Produto e Quantidade -->
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:12px">
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Produto</label>
+            <select id="exitProduct" required style="width:100%"></select>
+          </div>
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Quantidade</label>
+            <input id="exitQty" type="number" placeholder="0" min="1" required style="width:100%" />
+          </div>
+        </div>
+
+        <!-- Tipo de Saída e Data -->
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:12px">
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Tipo de Saída</label>
+            <select id="exitType" required style="width:100%">
+              <option value="">-- selecione --</option>
+              <option value="venda">Venda</option>
+              <option value="perda">Perda / Dano</option>
+              <option value="transferencia">Transferência</option>
+              <option value="otro">Outro</option>
+            </select>
+          </div>
+          <div>
+            <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Data</label>
+            <input id="exitDate" type="date" style="width:100%" />
+          </div>
+        </div>
+
+        <!-- Observação -->
+        <div>
+          <label style="display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px">Observação (opcional)</label>
+          <textarea id="exitNote" placeholder="Notas sobre esta saída..." rows="2" style="width:100%"></textarea>
+        </div>
+
+        <!-- Ações -->
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px">
+          <button type="button" onclick="window.history.back()" class="ghost">Cancelar</button>
+          <button type="submit" class="danger">✓ Registrar Saída</button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
+
